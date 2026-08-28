@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="images/wang-yunhe.jpg" alt="Portrait of Yunhe Wang" width="150">
-
 <h1>Yunhe Wang (王云鹤)</h1>
 
 <h3>Academic Homepage</h3>
