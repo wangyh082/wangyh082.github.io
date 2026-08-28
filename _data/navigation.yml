@@ -1,0 +1,25 @@
+# Main navigation
+main:
+  - title: "About"
+    url: "/#about"
+
+  - title: "Experience"
+    url: "/#professional-experience"
+
+  - title: "Education"
+    url: "/#education"
+
+  - title: "Projects"
+    url: "/#research-projects"
+
+  - title: "Publications"
+    url: "/#publications"
+
+  - title: "Honors"
+    url: "/#honors-awards"
+
+  - title: "Teaching"
+    url: "/#teaching"
+
+  - title: "Contact"
+    url: "/#contact"

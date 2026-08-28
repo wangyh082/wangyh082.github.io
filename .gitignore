@@ -1,0 +1,32 @@
+_site/
+push.sh
+.DS_Store
+tmp/
+local-preview/
+.bundle/
+.jekyll-cache/
+.sass-cache/
+vendor/
+node_modules/
+
+# Local development and internal audit material
+.github/
+docs/
+google_scholar_crawler/
+tools/
+.dockerignore
+Dockerfile.preview
+compose.preview.yml
+preview-jekyll.ps1
+run_server.sh
+DATA_SOURCES.md
+
+# Unused template and draft publication artwork
+images/500x300.png
+images/avatar-placeholder.svg
+images/publications/*.svg
+images/publications/framework/hsnoe-gr2.jpg
+images/publications/framework/method-figure-pending.svg
+images/publications/framework/morcc-gr2.jpg
+images/publications/framework/napso-gr1.jpg
+images/publications/framework/napso-gr2.jpg
