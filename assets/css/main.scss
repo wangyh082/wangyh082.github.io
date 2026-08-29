@@ -569,6 +569,48 @@ html {
     font-weight: 700;
 }
 
+.additional-publications {
+    margin-top: 1.55rem;
+}
+
+.additional-publications > h3 {
+    margin: 0 0 .35rem;
+    color: var(--academic-ink);
+    font-size: 1.02rem;
+}
+
+.publication-list-year {
+    margin: .9rem 0 .34rem;
+    color: #425866;
+    font-size: .86rem;
+    letter-spacing: .035em;
+}
+
+.publication-list--compact {
+    margin-bottom: .7rem;
+}
+
+.publication-list--compact > li {
+    margin-bottom: .34rem;
+    line-height: 1.48;
+}
+
+.publication-list--compact > li::before {
+    top: .08rem;
+}
+
+.publication-list--compact a {
+    color: #1769c2;
+    font-size: .84rem;
+    font-weight: 650;
+    text-decoration: none;
+}
+
+.publication-list--compact a:hover {
+    color: #0f4f96;
+    text-decoration: underline;
+}
+
 .placeholder-card {
     margin: .65rem 0;
     padding: .7rem .8rem;
