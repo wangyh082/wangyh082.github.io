@@ -125,6 +125,51 @@ redirect_from:
 
 <p class="section-note">Publications are grouped by their formal publication year. Records with representative figures retain the visual layout, while the remaining records use a text-only citation layout with complete author and publication details. <strong>Yunhe Wang</strong> is highlighted in bold, and <strong>*</strong> denotes the corresponding author where verified.</p>
 
+<section class="literature-map" id="literature-map" aria-labelledby="literature-map-title" data-source="{{ '/assets/data/literature-map.json' | relative_url }}">
+  <div class="literature-map__header">
+    <div>
+      <span class="literature-map__eyebrow">EVIDENCE-FILTERED CITATION NETWORK</span>
+      <h3 id="literature-map-title">Interactive Literature Map</h3>
+      <p id="literature-map-description">Every arrow represents a direct citation verified independently in both the Crossref reference record and the OpenAlex referenced-work graph. Topic similarity, shared authorship, and uncertain relationships are not used as links.</p>
+    </div>
+    <dl class="literature-map__summary" aria-label="Map coverage">
+      <div><dt>Papers included</dt><dd data-map-node-count>—</dd></div>
+      <div><dt>Verified citations</dt><dd data-map-edge-count>—</dd></div>
+      <div><dt>Evidence audit</dt><dd data-map-verified-on>—</dd></div>
+    </dl>
+  </div>
+
+  <div class="literature-map__toolbar" aria-label="Literature map controls">
+    <label for="literature-map-year">Highlight year</label>
+    <select id="literature-map-year" data-map-year><option value="all">All years</option></select>
+    <button type="button" data-map-action="zoom-out" aria-label="Zoom out">−</button>
+    <button type="button" data-map-action="zoom-in" aria-label="Zoom in">+</button>
+    <button type="button" data-map-action="reset">Reset view</button>
+    <span class="literature-map__interaction-hint">Drag the background to pan · Ctrl/⌘ + scroll to zoom</span>
+  </div>
+
+  <div class="literature-map__workspace">
+    <div class="literature-map__canvas" data-map-canvas>
+      <svg data-map-svg viewBox="0 0 1040 620" role="img" aria-labelledby="literature-map-title literature-map-description"></svg>
+      <div class="literature-map__tooltip" data-map-tooltip role="tooltip" hidden></div>
+    </div>
+    <aside class="literature-map__details" data-map-details aria-live="polite" aria-label="Selected paper and citation evidence">
+      <h4>Select a paper</h4>
+      <p>Choose a node to inspect its bibliographic record and every verified incoming or outgoing citation shown on the map.</p>
+    </aside>
+  </div>
+
+  <div class="literature-map__legend" aria-label="Map legend">
+    <span><i class="literature-map__shape literature-map__shape--journal" aria-hidden="true"></i>Journal article</span>
+    <span><i class="literature-map__shape literature-map__shape--conference" aria-hidden="true"></i>Conference paper</span>
+    <span><i class="literature-map__shape literature-map__shape--chapter" aria-hidden="true"></i>Book chapter</span>
+    <span><i class="literature-map__edge-key" aria-hidden="true"></i>Direct citation (citing → cited)</span>
+  </div>
+  <p class="literature-map__method">Strict inclusion rule: only papers participating in at least one doubly indexed citation are displayed. A missing paper or line means that the required evidence was not available; it does not prove that no relationship exists.</p>
+  <p class="literature-map__status" data-map-status role="status">Loading the verified citation network…</p>
+  <noscript><p class="literature-map__status">JavaScript is required for the interactive map. The complete publication list remains available below.</p></noscript>
+</section>
+
 <h3 class="publication-year">2026</h3>
 
 <ul class="publication-list">

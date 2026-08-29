@@ -1,0 +1,505 @@
+{
+  "version": 1,
+  "verified_on": "2026-08-30",
+  "source_paper_count": 43,
+  "included_paper_count": 34,
+  "edge_count": 49,
+  "inclusion_rule": "An edge is included only when the citing paper has an exact internal DOI in its Crossref reference list and OpenAlex independently records the same referenced-work link.",
+  "interpretation_note": "Edges represent verified direct citations only. Missing nodes or edges must not be interpreted as evidence that no relationship exists.",
+  "excluded_candidates": {
+    "crossref_only": 2,
+    "openalex_only": 1
+  },
+  "edges": [
+    {
+      "source": "10.1002/advs.202509247",
+      "target": "10.1002/advs.202205442",
+      "relation": "cites",
+      "evidence_level": "crossref+openalex",
+      "crossref_reference_position": 4,
+      "crossref_reference_key": "e_1_2_9_4_1",
+      "crossref_url": "https://api.crossref.org/works/10.1002%2Fadvs.202509247",
+      "openalex_url": "https://api.openalex.org/works/https://doi.org/10.1002/advs.202509247"
+    },
+    {
+      "source": "10.1002/advs.202524392",
+      "target": "10.1002/advs.202509247",
+      "relation": "cites",
+      "evidence_level": "crossref+openalex",
+      "crossref_reference_position": 11,
+      "crossref_reference_key": "e_1_2_9_12_1",
+      "crossref_url": "https://api.crossref.org/works/10.1002%2Fadvs.202524392",
+      "openalex_url": "https://api.openalex.org/works/https://doi.org/10.1002/advs.202524392"
+    },
+    {
+      "source": "10.1007/978-981-97-5578-3_25",
+      "target": "10.1016/j.knosys.2022.108713",
+      "relation": "cites",
+      "evidence_level": "crossref+openalex",
+      "crossref_reference_position": 10,
+      "crossref_reference_key": "25_CR10",
+      "crossref_url": "https://api.crossref.org/works/10.1007%2F978-981-97-5578-3_25",
+      "openalex_url": "https://api.openalex.org/works/https://doi.org/10.1007/978-981-97-5578-3_25"
+    },
+    {
+      "source": "10.1007/s00521-020-04846-2",
+      "target": "10.1109/jtehm.2019.2891746",
+      "relation": "cites",
+      "evidence_level": "crossref+openalex",
+      "crossref_reference_position": 14,
+      "crossref_reference_key": "4846_CR14",
+      "crossref_url": "https://api.crossref.org/works/10.1007%2Fs00521-020-04846-2",
+      "openalex_url": "https://api.openalex.org/works/https://doi.org/10.1007/s00521-020-04846-2"
+    },
+    {
+      "source": "10.1016/j.eswa.2024.123469",
+      "target": "10.1093/bib/bbaa258",
+      "relation": "cites",
+      "evidence_level": "crossref+openalex",
+      "crossref_reference_position": 12,
+      "crossref_reference_key": "10.1016/j.eswa.2024.123469_b12",
+      "crossref_url": "https://api.crossref.org/works/10.1016%2Fj.eswa.2024.123469",
+      "openalex_url": "https://api.openalex.org/works/https://doi.org/10.1016/j.eswa.2024.123469"
+    },
+    {
+      "source": "10.1016/j.ins.2021.11.030",
+      "target": "10.1016/j.ins.2020.03.095",
+      "relation": "cites",
+      "evidence_level": "crossref+openalex",
+      "crossref_reference_position": 32,
+      "crossref_reference_key": "10.1016/j.ins.2021.11.030_b0160",
+      "crossref_url": "https://api.crossref.org/works/10.1016%2Fj.ins.2021.11.030",
+      "openalex_url": "https://api.openalex.org/works/https://doi.org/10.1016/j.ins.2021.11.030"
+    },
+    {
+      "source": "10.1016/j.ins.2023.119104",
+      "target": "10.1016/j.ins.2020.03.095",
+      "relation": "cites",
+      "evidence_level": "crossref+openalex",
+      "crossref_reference_position": 10,
+      "crossref_reference_key": "10.1016/j.ins.2023.119104_br0100",
+      "crossref_url": "https://api.crossref.org/works/10.1016%2Fj.ins.2023.119104",
+      "openalex_url": "https://api.openalex.org/works/https://doi.org/10.1016/j.ins.2023.119104"
+    },
+    {
+      "source": "10.1016/j.ins.2023.119104",
+      "target": "10.1016/j.knosys.2021.107633",
+      "relation": "cites",
+      "evidence_level": "crossref+openalex",
+      "crossref_reference_position": 29,
+      "crossref_reference_key": "10.1016/j.ins.2023.119104_br0290",
+      "crossref_url": "https://api.crossref.org/works/10.1016%2Fj.ins.2023.119104",
+      "openalex_url": "https://api.openalex.org/works/https://doi.org/10.1016/j.ins.2023.119104"
+    },
+    {
+      "source": "10.1016/j.ins.2023.119104",
+      "target": "10.1016/j.knosys.2022.108713",
+      "relation": "cites",
+      "evidence_level": "crossref+openalex",
+      "crossref_reference_position": 7,
+      "crossref_reference_key": "10.1016/j.ins.2023.119104_br0070",
+      "crossref_url": "https://api.crossref.org/works/10.1016%2Fj.ins.2023.119104",
+      "openalex_url": "https://api.openalex.org/works/https://doi.org/10.1016/j.ins.2023.119104"
+    },
+    {
+      "source": "10.1016/j.ins.2023.119104",
+      "target": "10.1109/tcbb.2020.2974953",
+      "relation": "cites",
+      "evidence_level": "crossref+openalex",
+      "crossref_reference_position": 6,
+      "crossref_reference_key": "10.1016/j.ins.2023.119104_br0060",
+      "crossref_url": "https://api.crossref.org/works/10.1016%2Fj.ins.2023.119104",
+      "openalex_url": "https://api.openalex.org/works/https://doi.org/10.1016/j.ins.2023.119104"
+    },
+    {
+      "source": "10.1016/j.ins.2023.119104",
+      "target": "10.1109/tcyb.2021.3069434",
+      "relation": "cites",
+      "evidence_level": "crossref+openalex",
+      "crossref_reference_position": 8,
+      "crossref_reference_key": "10.1016/j.ins.2023.119104_br0080",
+      "crossref_url": "https://api.crossref.org/works/10.1016%2Fj.ins.2023.119104",
+      "openalex_url": "https://api.openalex.org/works/https://doi.org/10.1016/j.ins.2023.119104"
+    },
+    {
+      "source": "10.1016/j.knosys.2022.108713",
+      "target": "10.3390/math9020171",
+      "relation": "cites",
+      "evidence_level": "crossref+openalex",
+      "crossref_reference_position": 10,
+      "crossref_reference_key": "10.1016/j.knosys.2022.108713_b10",
+      "crossref_url": "https://api.crossref.org/works/10.1016%2Fj.knosys.2022.108713",
+      "openalex_url": "https://api.openalex.org/works/https://doi.org/10.1016/j.knosys.2022.108713"
+    },
+    {
+      "source": "10.1016/j.knosys.2026.115870",
+      "target": "10.1016/j.csbj.2022.04.023",
+      "relation": "cites",
+      "evidence_level": "crossref+openalex",
+      "crossref_reference_position": 10,
+      "crossref_reference_key": "10.1016/j.knosys.2026.115870_bib0010",
+      "crossref_url": "https://api.crossref.org/works/10.1016%2Fj.knosys.2026.115870",
+      "openalex_url": "https://api.openalex.org/works/https://doi.org/10.1016/j.knosys.2026.115870"
+    },
+    {
+      "source": "10.1016/j.knosys.2026.115870",
+      "target": "10.1016/j.eswa.2024.123469",
+      "relation": "cites",
+      "evidence_level": "crossref+openalex",
+      "crossref_reference_position": 4,
+      "crossref_reference_key": "10.1016/j.knosys.2026.115870_bib0004",
+      "crossref_url": "https://api.crossref.org/works/10.1016%2Fj.knosys.2026.115870",
+      "openalex_url": "https://api.openalex.org/works/https://doi.org/10.1016/j.knosys.2026.115870"
+    },
+    {
+      "source": "10.1016/j.knosys.2026.115870",
+      "target": "10.1016/j.knosys.2021.107633",
+      "relation": "cites",
+      "evidence_level": "crossref+openalex",
+      "crossref_reference_position": 16,
+      "crossref_reference_key": "10.1016/j.knosys.2026.115870_bib0016",
+      "crossref_url": "https://api.crossref.org/works/10.1016%2Fj.knosys.2026.115870",
+      "openalex_url": "https://api.openalex.org/works/https://doi.org/10.1016/j.knosys.2026.115870"
+    },
+    {
+      "source": "10.1016/j.knosys.2026.115870",
+      "target": "10.1109/tcbb.2024.3385402",
+      "relation": "cites",
+      "evidence_level": "crossref+openalex",
+      "crossref_reference_position": 5,
+      "crossref_reference_key": "10.1016/j.knosys.2026.115870_bib0005",
+      "crossref_url": "https://api.crossref.org/works/10.1016%2Fj.knosys.2026.115870",
+      "openalex_url": "https://api.openalex.org/works/https://doi.org/10.1016/j.knosys.2026.115870"
+    },
+    {
+      "source": "10.1021/acs.analchem.5c06601",
+      "target": "10.1002/advs.202205442",
+      "relation": "cites",
+      "evidence_level": "crossref+openalex",
+      "crossref_reference_position": 25,
+      "crossref_reference_key": "ref25/cit25",
+      "crossref_url": "https://api.crossref.org/works/10.1021%2Facs.analchem.5c06601",
+      "openalex_url": "https://api.openalex.org/works/https://doi.org/10.1021/acs.analchem.5c06601"
+    },
+    {
+      "source": "10.1021/acs.analchem.5c06601",
+      "target": "10.1002/advs.202509247",
+      "relation": "cites",
+      "evidence_level": "crossref+openalex",
+      "crossref_reference_position": 12,
+      "crossref_reference_key": "ref12/cit12",
+      "crossref_url": "https://api.crossref.org/works/10.1021%2Facs.analchem.5c06601",
+      "openalex_url": "https://api.openalex.org/works/https://doi.org/10.1021/acs.analchem.5c06601"
+    },
+    {
+      "source": "10.1021/acs.analchem.5c06601",
+      "target": "10.1016/j.csbj.2022.04.023",
+      "relation": "cites",
+      "evidence_level": "crossref+openalex",
+      "crossref_reference_position": 24,
+      "crossref_reference_key": "ref24/cit24",
+      "crossref_url": "https://api.crossref.org/works/10.1021%2Facs.analchem.5c06601",
+      "openalex_url": "https://api.openalex.org/works/https://doi.org/10.1021/acs.analchem.5c06601"
+    },
+    {
+      "source": "10.1021/acs.analchem.5c06601",
+      "target": "10.1038/s41467-023-42547-1",
+      "relation": "cites",
+      "evidence_level": "crossref+openalex",
+      "crossref_reference_position": 34,
+      "crossref_reference_key": "ref34/cit34",
+      "crossref_url": "https://api.crossref.org/works/10.1021%2Facs.analchem.5c06601",
+      "openalex_url": "https://api.openalex.org/works/https://doi.org/10.1021/acs.analchem.5c06601"
+    },
+    {
+      "source": "10.1021/acs.analchem.5c06601",
+      "target": "10.1093/bioinformatics/btad075",
+      "relation": "cites",
+      "evidence_level": "crossref+openalex",
+      "crossref_reference_position": 20,
+      "crossref_reference_key": "ref20/cit20",
+      "crossref_url": "https://api.crossref.org/works/10.1021%2Facs.analchem.5c06601",
+      "openalex_url": "https://api.openalex.org/works/https://doi.org/10.1021/acs.analchem.5c06601"
+    },
+    {
+      "source": "10.1021/acs.analchem.5c06601",
+      "target": "10.1609/aaai.v36i4.20392",
+      "relation": "cites",
+      "evidence_level": "crossref+openalex",
+      "crossref_reference_position": 27,
+      "crossref_reference_key": "ref27/cit27",
+      "crossref_url": "https://api.crossref.org/works/10.1021%2Facs.analchem.5c06601",
+      "openalex_url": "https://api.openalex.org/works/https://doi.org/10.1021/acs.analchem.5c06601"
+    },
+    {
+      "source": "10.1021/acs.jcim.5c01397",
+      "target": "10.1093/bib/bbaa258",
+      "relation": "cites",
+      "evidence_level": "crossref+openalex",
+      "crossref_reference_position": 17,
+      "crossref_reference_key": "ref17/cit17",
+      "crossref_url": "https://api.crossref.org/works/10.1021%2Facs.jcim.5c01397",
+      "openalex_url": "https://api.openalex.org/works/https://doi.org/10.1021/acs.jcim.5c01397"
+    },
+    {
+      "source": "10.1021/acs.jcim.5c01397",
+      "target": "10.1109/tcyb.2021.3069434",
+      "relation": "cites",
+      "evidence_level": "crossref+openalex",
+      "crossref_reference_position": 16,
+      "crossref_reference_key": "ref16/cit16",
+      "crossref_url": "https://api.crossref.org/works/10.1021%2Facs.jcim.5c01397",
+      "openalex_url": "https://api.openalex.org/works/https://doi.org/10.1021/acs.jcim.5c01397"
+    },
+    {
+      "source": "10.1021/acs.jcim.5c01397",
+      "target": "10.1109/tsmc.2021.3112049",
+      "relation": "cites",
+      "evidence_level": "crossref+openalex",
+      "crossref_reference_position": 15,
+      "crossref_reference_key": "ref15/cit15",
+      "crossref_url": "https://api.crossref.org/works/10.1021%2Facs.jcim.5c01397",
+      "openalex_url": "https://api.openalex.org/works/https://doi.org/10.1021/acs.jcim.5c01397"
+    },
+    {
+      "source": "10.1021/acs.jcim.5c01397",
+      "target": "10.3390/math9020171",
+      "relation": "cites",
+      "evidence_level": "crossref+openalex",
+      "crossref_reference_position": 7,
+      "crossref_reference_key": "ref7/cit7",
+      "crossref_url": "https://api.crossref.org/works/10.1021%2Facs.jcim.5c01397",
+      "openalex_url": "https://api.openalex.org/works/https://doi.org/10.1021/acs.jcim.5c01397"
+    },
+    {
+      "source": "10.1038/s41467-026-73055-7",
+      "target": "10.1093/bioinformatics/btad075",
+      "relation": "cites",
+      "evidence_level": "crossref+openalex",
+      "crossref_reference_position": 18,
+      "crossref_reference_key": "73055_CR18",
+      "crossref_url": "https://api.crossref.org/works/10.1038%2Fs41467-026-73055-7",
+      "openalex_url": "https://api.openalex.org/works/https://doi.org/10.1038/s41467-026-73055-7"
+    },
+    {
+      "source": "10.1093/bioinformatics/btae421",
+      "target": "10.1002/advs.202205442",
+      "relation": "cites",
+      "evidence_level": "crossref+openalex",
+      "crossref_reference_position": 8,
+      "crossref_reference_key": "2024071019300479800_btae421-B8",
+      "crossref_url": "https://api.crossref.org/works/10.1093%2Fbioinformatics%2Fbtae421",
+      "openalex_url": "https://api.openalex.org/works/https://doi.org/10.1093/bioinformatics/btae421"
+    },
+    {
+      "source": "10.1093/bioinformatics/btae421",
+      "target": "10.1093/bib/bbaa393",
+      "relation": "cites",
+      "evidence_level": "crossref+openalex",
+      "crossref_reference_position": 25,
+      "crossref_reference_key": "2024071019300479800_btae421-B25",
+      "crossref_url": "https://api.crossref.org/works/10.1093%2Fbioinformatics%2Fbtae421",
+      "openalex_url": "https://api.openalex.org/works/https://doi.org/10.1093/bioinformatics/btae421"
+    },
+    {
+      "source": "10.1109/bibm66473.2025.11356139",
+      "target": "10.1002/advs.202509247",
+      "relation": "cites",
+      "evidence_level": "crossref+openalex",
+      "crossref_reference_position": 8,
+      "crossref_reference_key": "ref8",
+      "crossref_url": "https://api.crossref.org/works/10.1109%2Fbibm66473.2025.11356139",
+      "openalex_url": "https://api.openalex.org/works/https://doi.org/10.1109/bibm66473.2025.11356139"
+    },
+    {
+      "source": "10.1109/bibm66473.2025.11356139",
+      "target": "10.1093/bioinformatics/btad075",
+      "relation": "cites",
+      "evidence_level": "crossref+openalex",
+      "crossref_reference_position": 12,
+      "crossref_reference_key": "ref12",
+      "crossref_url": "https://api.crossref.org/works/10.1109%2Fbibm66473.2025.11356139",
+      "openalex_url": "https://api.openalex.org/works/https://doi.org/10.1109/bibm66473.2025.11356139"
+    },
+    {
+      "source": "10.1109/bibm66473.2025.11356139",
+      "target": "10.1609/aaai.v36i4.20392",
+      "relation": "cites",
+      "evidence_level": "crossref+openalex",
+      "crossref_reference_position": 6,
+      "crossref_reference_key": "ref6",
+      "crossref_url": "https://api.crossref.org/works/10.1109%2Fbibm66473.2025.11356139",
+      "openalex_url": "https://api.openalex.org/works/https://doi.org/10.1109/bibm66473.2025.11356139"
+    },
+    {
+      "source": "10.1109/ccdc55256.2022.10034289",
+      "target": "10.1007/s00521-020-04846-2",
+      "relation": "cites",
+      "evidence_level": "crossref+openalex",
+      "crossref_reference_position": 6,
+      "crossref_reference_key": "ref6",
+      "crossref_url": "https://api.crossref.org/works/10.1109%2Fccdc55256.2022.10034289",
+      "openalex_url": "https://api.openalex.org/works/https://doi.org/10.1109/ccdc55256.2022.10034289"
+    },
+    {
+      "source": "10.1109/ccdc55256.2022.10034289",
+      "target": "10.1016/j.knosys.2021.107633",
+      "relation": "cites",
+      "evidence_level": "crossref+openalex",
+      "crossref_reference_position": 4,
+      "crossref_reference_key": "ref4",
+      "crossref_url": "https://api.crossref.org/works/10.1109%2Fccdc55256.2022.10034289",
+      "openalex_url": "https://api.openalex.org/works/https://doi.org/10.1109/ccdc55256.2022.10034289"
+    },
+    {
+      "source": "10.1109/ccdc55256.2022.10034289",
+      "target": "10.1109/jtehm.2019.2891746",
+      "relation": "cites",
+      "evidence_level": "crossref+openalex",
+      "crossref_reference_position": 7,
+      "crossref_reference_key": "ref7",
+      "crossref_url": "https://api.crossref.org/works/10.1109%2Fccdc55256.2022.10034289",
+      "openalex_url": "https://api.openalex.org/works/https://doi.org/10.1109/ccdc55256.2022.10034289"
+    },
+    {
+      "source": "10.1109/ccdc55256.2022.10034289",
+      "target": "10.1109/tcbb.2020.2974953",
+      "relation": "cites",
+      "evidence_level": "crossref+openalex",
+      "crossref_reference_position": 5,
+      "crossref_reference_key": "ref5",
+      "crossref_url": "https://api.crossref.org/works/10.1109%2Fccdc55256.2022.10034289",
+      "openalex_url": "https://api.openalex.org/works/https://doi.org/10.1109/ccdc55256.2022.10034289"
+    },
+    {
+      "source": "10.1109/jbhi.2025.3572310",
+      "target": "10.1109/tsmc.2021.3112049",
+      "relation": "cites",
+      "evidence_level": "crossref+openalex",
+      "crossref_reference_position": 24,
+      "crossref_reference_key": "ref24",
+      "crossref_url": "https://api.crossref.org/works/10.1109%2Fjbhi.2025.3572310",
+      "openalex_url": "https://api.openalex.org/works/https://doi.org/10.1109/jbhi.2025.3572310"
+    },
+    {
+      "source": "10.1109/jbhi.2025.3628018",
+      "target": "10.1002/advs.202205442",
+      "relation": "cites",
+      "evidence_level": "crossref+openalex",
+      "crossref_reference_position": 36,
+      "crossref_reference_key": "ref36",
+      "crossref_url": "https://api.crossref.org/works/10.1109%2Fjbhi.2025.3628018",
+      "openalex_url": "https://api.openalex.org/works/https://doi.org/10.1109/jbhi.2025.3628018"
+    },
+    {
+      "source": "10.1109/jbhi.2025.3628018",
+      "target": "10.1109/jtehm.2019.2891746",
+      "relation": "cites",
+      "evidence_level": "crossref+openalex",
+      "crossref_reference_position": 5,
+      "crossref_reference_key": "ref5",
+      "crossref_url": "https://api.crossref.org/works/10.1109%2Fjbhi.2025.3628018",
+      "openalex_url": "https://api.openalex.org/works/https://doi.org/10.1109/jbhi.2025.3628018"
+    },
+    {
+      "source": "10.1109/jbhi.2025.3628018",
+      "target": "10.1109/tcbb.2020.2974953",
+      "relation": "cites",
+      "evidence_level": "crossref+openalex",
+      "crossref_reference_position": 4,
+      "crossref_reference_key": "ref4",
+      "crossref_url": "https://api.crossref.org/works/10.1109%2Fjbhi.2025.3628018",
+      "openalex_url": "https://api.openalex.org/works/https://doi.org/10.1109/jbhi.2025.3628018"
+    },
+    {
+      "source": "10.1109/jbhi.2025.3628018",
+      "target": "10.1609/aaai.v36i4.20392",
+      "relation": "cites",
+      "evidence_level": "crossref+openalex",
+      "crossref_reference_position": 15,
+      "crossref_reference_key": "ref15",
+      "crossref_url": "https://api.crossref.org/works/10.1109%2Fjbhi.2025.3628018",
+      "openalex_url": "https://api.openalex.org/works/https://doi.org/10.1109/jbhi.2025.3628018"
+    },
+    {
+      "source": "10.1109/tcbb.2020.2974953",
+      "target": "10.1109/jtehm.2019.2891746",
+      "relation": "cites",
+      "evidence_level": "crossref+openalex",
+      "crossref_reference_position": 55,
+      "crossref_reference_key": "ref41",
+      "crossref_url": "https://api.crossref.org/works/10.1109%2Ftcbb.2020.2974953",
+      "openalex_url": "https://api.openalex.org/works/https://doi.org/10.1109/tcbb.2020.2974953"
+    },
+    {
+      "source": "10.1109/tcbb.2024.3385402",
+      "target": "10.1109/ccdc55256.2022.10034289",
+      "relation": "cites",
+      "evidence_level": "crossref+openalex",
+      "crossref_reference_position": 12,
+      "crossref_reference_key": "ref12",
+      "crossref_url": "https://api.crossref.org/works/10.1109%2Ftcbb.2024.3385402",
+      "openalex_url": "https://api.openalex.org/works/https://doi.org/10.1109/tcbb.2024.3385402"
+    },
+    {
+      "source": "10.1109/tcyb.2021.3069434",
+      "target": "10.1016/j.ins.2020.03.095",
+      "relation": "cites",
+      "evidence_level": "crossref+openalex",
+      "crossref_reference_position": 9,
+      "crossref_reference_key": "ref9",
+      "crossref_url": "https://api.crossref.org/works/10.1109%2Ftcyb.2021.3069434",
+      "openalex_url": "https://api.openalex.org/works/https://doi.org/10.1109/tcyb.2021.3069434"
+    },
+    {
+      "source": "10.3934/mbe.2021354",
+      "target": "10.1016/j.ins.2020.03.095",
+      "relation": "cites",
+      "evidence_level": "crossref+openalex",
+      "crossref_reference_position": 2,
+      "crossref_reference_key": "key-10.3934/mbe.2021354-2",
+      "crossref_url": "https://api.crossref.org/works/10.3934%2Fmbe.2021354",
+      "openalex_url": "https://api.openalex.org/works/https://doi.org/10.3934/mbe.2021354"
+    },
+    {
+      "source": "10.3934/mbe.2021354",
+      "target": "10.1109/tcyb.2021.3069434",
+      "relation": "cites",
+      "evidence_level": "crossref+openalex",
+      "crossref_reference_position": 4,
+      "crossref_reference_key": "key-10.3934/mbe.2021354-4",
+      "crossref_url": "https://api.crossref.org/works/10.3934%2Fmbe.2021354",
+      "openalex_url": "https://api.openalex.org/works/https://doi.org/10.3934/mbe.2021354"
+    },
+    {
+      "source": "10.3934/mbe.2021354",
+      "target": "10.3390/math9020171",
+      "relation": "cites",
+      "evidence_level": "crossref+openalex",
+      "crossref_reference_position": 1,
+      "crossref_reference_key": "key-10.3934/mbe.2021354-1",
+      "crossref_url": "https://api.crossref.org/works/10.3934%2Fmbe.2021354",
+      "openalex_url": "https://api.openalex.org/works/https://doi.org/10.3934/mbe.2021354"
+    },
+    {
+      "source": "10.4018/joeuc.302661",
+      "target": "10.1109/tcyb.2021.3069434",
+      "relation": "cites",
+      "evidence_level": "crossref+openalex",
+      "crossref_reference_position": 31,
+      "crossref_reference_key": "JOEUC.302661-30",
+      "crossref_url": "https://api.crossref.org/works/10.4018%2Fjoeuc.302661",
+      "openalex_url": "https://api.openalex.org/works/https://doi.org/10.4018/joeuc.302661"
+    },
+    {
+      "source": "10.4018/joeuc.302661",
+      "target": "10.1109/tsmc.2021.3112049",
+      "relation": "cites",
+      "evidence_level": "crossref+openalex",
+      "crossref_reference_position": 30,
+      "crossref_reference_key": "JOEUC.302661-29",
+      "crossref_url": "https://api.crossref.org/works/10.4018%2Fjoeuc.302661",
+      "openalex_url": "https://api.openalex.org/works/https://doi.org/10.4018/joeuc.302661"
+    }
+  ]
+}
