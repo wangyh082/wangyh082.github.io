@@ -6,7 +6,8 @@ local-preview/
 .bundle/
 .jekyll-cache/
 .sass-cache/
-vendor/
+/vendor/
+/assets/js/vendor/
 node_modules/
 
 # Local development and internal audit material
