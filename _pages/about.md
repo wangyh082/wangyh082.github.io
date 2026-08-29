@@ -123,7 +123,7 @@ redirect_from:
   <div class="section-title-wrap"><h2>Publications</h2></div>
 </div>
 
-<p class="section-note">Publications are grouped by year. Records with representative figures retain the visual layout, while the remaining records are presented as a compact list without images. <strong>Yunhe Wang</strong> is highlighted in bold, and <strong>*</strong> denotes the corresponding author.</p>
+<p class="section-note">Publications are grouped by their formal publication year. Records with representative figures retain the visual layout, while the remaining records use a text-only citation layout with complete author and publication details. <strong>Yunhe Wang</strong> is highlighted in bold, and <strong>*</strong> denotes the corresponding author where verified.</p>
 
 <h3 class="publication-year">2026</h3>
 
@@ -136,7 +136,7 @@ redirect_from:
 </ul>
 
 <ul class="publication-list publication-list--compact">
-  <li><a href="https://www.researchgate.net/publication/402043993_PAIR_Reconstructing_Single-Cell_Open-Chromatin_Landscapes_for_Transcription_Factor_Regulome_Mapping">PAIR: Reconstructing Single‐Cell Open‐Chromatin Landscapes for Transcription Factor Regulome Mapping</a></li>
+  <li><article class="publication-info publication-compact"><h4><a href="https://doi.org/10.1002/advs.202524392">PAIR: Reconstructing Single-Cell Open-Chromatin Landscapes for Transcription Factor Regulome Mapping</a></h4><p>Yanchi Su, Qi Qi, Yi Fan, Yubo Wang, Gaoyang Hao, Ka-Chun Wong, <strong>Yunhe Wang</strong>, and Xiangtao Li.</p><p class="publication-venue"><em>Advanced Science</em>, 13(29), Article e24392, 2026.</p><p class="publication-links"><a href="https://doi.org/10.1002/advs.202524392">DOI: 10.1002/advs.202524392</a></p></article></li>
 </ul>
 
 <h3 class="publication-year">2025</h3>
@@ -148,7 +148,7 @@ redirect_from:
 </ul>
 
 <ul class="publication-list publication-list--compact">
-  <li><a href="https://www.researchgate.net/publication/395351062_Dynamic_Synthesis_of_Multi-Modal_Representations_for_CITE-seq_Data_Integration_and_Analysis">Dynamic Synthesis of Multi‐Modal Representations for CITE‐seq Data Integration and Analysis</a></li>
+  <li><article class="publication-info publication-compact"><h4><a href="https://doi.org/10.1002/advs.202509247">Dynamic Synthesis of Multi-Modal Representations for CITE-seq Data Integration and Analysis</a></h4><p>Yinan Shi, Yanchi Su, Yue Cheng, Ka-Chun Wong, <strong>Yunhe Wang</strong>, and Xiangtao Li.</p><p class="publication-venue"><em>Advanced Science</em>, 12(44), Article e09247, 2025.</p><p class="publication-links"><a href="https://doi.org/10.1002/advs.202509247">DOI: 10.1002/advs.202509247</a></p></article></li>
 </ul>
 
 <h3 class="publication-year">2024</h3>
@@ -159,8 +159,8 @@ redirect_from:
 </ul>
 
 <ul class="publication-list publication-list--compact">
-  <li><a href="https://www.researchgate.net/publication/381737078_PredGCN_a_Pruning-enabled_Gene-Cell_Net_for_automatic_cell_annotation_of_single_cell_transcriptome_data">PredGCN: a Pruning-enabled Gene-Cell Net for automatic cell annotation of single cell transcriptome data</a></li>
-  <li><a href="https://www.researchgate.net/publication/379603057_Exhaustive_Exploitation_of_Nature-Inspired_Computation_for_Cancer_Screening_in_an_Ensemble_Manner">Exhaustive Exploitation of Nature-Inspired Computation for Cancer Screening in an Ensemble Manner</a></li>
+  <li><article class="publication-info publication-compact"><h4><a href="https://doi.org/10.1093/bioinformatics/btae421">PredGCN: a Pruning-enabled Gene-Cell Net for automatic cell annotation of single cell transcriptome data</a></h4><p>Qi Qi, <strong>Yunhe Wang</strong>, Yujian Huang, Yi Fan, and Xiangtao Li.</p><p class="publication-venue"><em>Bioinformatics</em>, 40(7), Article btae421, 2024.</p><p class="publication-links"><a href="https://doi.org/10.1093/bioinformatics/btae421">DOI: 10.1093/bioinformatics/btae421</a></p></article></li>
+  <li><article class="publication-info publication-compact"><h4><a href="https://doi.org/10.1109/TCBB.2024.3385402">Exhaustive Exploitation of Nature-Inspired Computation for Cancer Screening in an Ensemble Manner</a></h4><p>Xubin Wang, <strong>Yunhe Wang</strong>, Zhiqiang Ma, Ka-Chun Wong, and Xiangtao Li.</p><p class="publication-venue"><em>IEEE/ACM Transactions on Computational Biology and Bioinformatics</em>, 21(5):1366–1379, 2024.</p><p class="publication-links"><a href="https://doi.org/10.1109/TCBB.2024.3385402">DOI: 10.1109/TCBB.2024.3385402</a></p></article></li>
 </ul>
 
 <h3 class="publication-year">2023</h3>
@@ -170,9 +170,9 @@ redirect_from:
 </ul>
 
 <ul class="publication-list publication-list--compact">
-  <li><a href="https://www.researchgate.net/publication/375023089_Dynamic_characterization_and_interpretation_for_protein-RNA_interactions_across_diverse_cellular_conditions_using_HDRNet">Dynamic characterization and interpretation for protein-RNA interactions across diverse cellular conditions using HDRNet</a></li>
-  <li><a href="https://www.researchgate.net/publication/371409231_Reliable_Identification_and_Interpretation_of_Single-Cell_Molecular_Heterogeneity_and_Transcriptional_Regulation_using_Dynamic_Ensemble_Pruning">Reliable Identification and Interpretation of Single‐Cell Molecular Heterogeneity and Transcriptional Regulation using Dynamic Ensemble Pruning</a></li>
-  <li><a href="https://www.researchgate.net/publication/370639877_Convex_Combination_Multiple_Populations_Competitive_Swarm_Optimization_for_moving_target_search_using_UAVs">Convex Combination Multiple Populations Competitive Swarm Optimization for moving target search using UAVs</a></li>
+  <li><article class="publication-info publication-compact"><h4><a href="https://doi.org/10.1038/s41467-023-42547-1">Dynamic characterization and interpretation for protein-RNA interactions across diverse cellular conditions using HDRNet</a></h4><p>Haoran Zhu, Yuning Yang, <strong>Yunhe Wang</strong>, Fuzhou Wang, Yujian Huang, Yi Chang, Ka-Chun Wong, and Xiangtao Li.</p><p class="publication-venue"><em>Nature Communications</em>, 14, Article 6824, 2023.</p><p class="publication-links"><a href="https://doi.org/10.1038/s41467-023-42547-1">DOI: 10.1038/s41467-023-42547-1</a></p></article></li>
+  <li><article class="publication-info publication-compact"><h4><a href="https://doi.org/10.1002/advs.202205442">Reliable Identification and Interpretation of Single-Cell Molecular Heterogeneity and Transcriptional Regulation using Dynamic Ensemble Pruning</a></h4><p>Yi Fan, <strong>Yunhe Wang</strong>, Fuzhou Wang, Lei Huang, Yuning Yang, Ka-Chun Wong, and Xiangtao Li.</p><p class="publication-venue"><em>Advanced Science</em>, 10(22), Article e2205442, 2023.</p><p class="publication-links"><a href="https://doi.org/10.1002/advs.202205442">DOI: 10.1002/advs.202205442</a></p></article></li>
+  <li><article class="publication-info publication-compact"><h4><a href="https://doi.org/10.1016/j.ins.2023.119104">Convex combination multiple populations competitive swarm optimization for moving target search using UAVs</a></h4><p>Tianxi Ma, <strong>Yunhe Wang</strong>, and Xiangtao Li.</p><p class="publication-venue"><em>Information Sciences</em>, 641, Article 119104, 2023.</p><p class="publication-links"><a href="https://doi.org/10.1016/j.ins.2023.119104">DOI: 10.1016/j.ins.2023.119104</a></p></article></li>
 </ul>
 
 <h3 class="publication-year">2022</h3>
@@ -183,54 +183,54 @@ redirect_from:
 </ul>
 
 <ul class="publication-list publication-list--compact">
-  <li><a href="https://www.researchgate.net/publication/368515699_Exploring_Cancer_Biomarker_Genes_from_Gene_Expression_Data_via_Natureinspired_Multiobjective_Optimization">Exploring Cancer Biomarker Genes from Gene Expression Data via Natureinspired Multiobjective Optimization</a></li>
-  <li><a href="https://www.researchgate.net/publication/361774739_ZINB-Based_Graph_Embedding_Autoencoder_for_Single-Cell_RNA-Seq_Interpretations">ZINB-Based Graph Embedding Autoencoder for Single-Cell RNA-Seq Interpretations</a></li>
-  <li><a href="https://www.researchgate.net/publication/360141540_GMHCC_High-throughput_Analysis_of_Biomolecular_Data_using_Graph-based_Multiple_Hierarchical_Consensus_Clustering">GMHCC: High-throughput Analysis of Biomolecular Data using Graph-based Multiple Hierarchical Consensus Clustering</a></li>
-  <li><a href="https://www.researchgate.net/publication/359805240_UCAV_Path_Planning_for_Avoiding_Obstacles_using_Cooperative_Co-evolution_Spider_Monkey_Optimization">UCAV Path Planning for Avoiding Obstacles using Cooperative Co-evolution Spider Monkey Optimization</a></li>
-  <li><a href="https://www.researchgate.net/publication/360295587_scEFSC_Accurate_Single-cell_RNA-seq_Data_Analysis_via_Ensemble_Consensus_Clustering_Based_on_Multiple_Feature_Selections">scEFSC: Accurate Single-cell RNA-seq Data Analysis via Ensemble Consensus Clustering Based on Multiple Feature Selections</a></li>
-  <li><a href="https://www.researchgate.net/publication/363046501_Improved_Artificial_Bee_Colony_Algorithm_for_Multimodal_Optimization_Based_on_Crowding_Method">Improved Artificial Bee Colony Algorithm for Multimodal Optimization Based on Crowding Method</a></li>
+  <li><article class="publication-info publication-compact"><h4><a href="https://doi.org/10.1109/TCYB.2021.3069434">Evolutionary Multiobjective Clustering Algorithms With Ensemble for Patient Stratification</a></h4><p><strong>Yunhe Wang</strong>, Xiangtao Li, Ka-Chun Wong, Yi Chang, and Shengxiang Yang.</p><p class="publication-venue"><em>IEEE Transactions on Cybernetics</em>, 52(10):11027–11040, 2022.</p><p class="publication-links"><a href="https://doi.org/10.1109/TCYB.2021.3069434">DOI: 10.1109/TCYB.2021.3069434</a></p></article></li>
+  <li><article class="publication-info publication-compact"><h4><a href="https://doi.org/10.1109/CCDC55256.2022.10034289">Exploring Cancer Biomarker Genes from Gene Expression Data via Natureinspired Multiobjective Optimization</a></h4><p>Huimin Gao, Chuang Bian, Xubin Wang, Xiangtao Li, and <strong>Yunhe Wang</strong>.</p><p class="publication-venue"><em>2022 34th Chinese Control and Decision Conference (CCDC)</em>, pp. 5000–5007, 2022.</p><p class="publication-links"><a href="https://doi.org/10.1109/CCDC55256.2022.10034289">DOI: 10.1109/CCDC55256.2022.10034289</a></p></article></li>
+  <li><article class="publication-info publication-compact"><h4><a href="https://doi.org/10.1609/aaai.v36i4.20392">ZINB-Based Graph Embedding Autoencoder for Single-Cell RNA-Seq Interpretations</a></h4><p>Zhuohan Yu, Yifu Lu, <strong>Yunhe Wang</strong>, Fan Tang, Ka-Chun Wong, and Xiangtao Li.</p><p class="publication-venue"><em>Proceedings of the AAAI Conference on Artificial Intelligence</em>, 36(4):4671–4679, 2022.</p><p class="publication-links"><a href="https://doi.org/10.1609/aaai.v36i4.20392">DOI: 10.1609/aaai.v36i4.20392</a></p></article></li>
+  <li><article class="publication-info publication-compact"><h4><a href="https://doi.org/10.4018/JOEUC.302661">Improved Artificial Bee Colony Algorithm for Multimodal Optimization Based on Crowding Method</a></h4><p>Shijing Ma, <strong>Yunhe Wang</strong>, and Shouwei Zhang.</p><p class="publication-venue"><em>Journal of Organizational and End User Computing</em>, 34(3):1–18, 2022.</p><p class="publication-links"><a href="https://doi.org/10.4018/JOEUC.302661">DOI: 10.4018/JOEUC.302661</a></p></article></li>
+  <li><article class="publication-info publication-compact"><h4><a href="https://doi.org/10.1016/j.knosys.2022.108713">UCAV Path Planning for Avoiding Obstacles using Cooperative Co-evolution Spider Monkey Optimization</a></h4><p>Haoran Zhu, <strong>Yunhe Wang</strong>, and Xiangtao Li.</p><p class="publication-venue"><em>Knowledge-Based Systems</em>, 246, Article 108713, 2022.</p><p class="publication-links"><a href="https://doi.org/10.1016/j.knosys.2022.108713">DOI: 10.1016/j.knosys.2022.108713</a></p></article></li>
+  <li><article class="publication-info publication-compact"><h4><a href="https://doi.org/10.1093/bioinformatics/btac290">GMHCC: high-throughput analysis of biomolecular data using graph-based multiple hierarchical consensus clustering</a></h4><p>Yifu Lu, Zhuohan Yu, <strong>Yunhe Wang</strong>, Zhiqiang Ma, Ka-Chun Wong, and Xiangtao Li.</p><p class="publication-venue"><em>Bioinformatics</em>, 38(11):3020–3028, 2022.</p><p class="publication-links"><a href="https://doi.org/10.1093/bioinformatics/btac290">DOI: 10.1093/bioinformatics/btac290</a></p></article></li>
+  <li><article class="publication-info publication-compact"><h4><a href="https://doi.org/10.1016/j.csbj.2022.04.023">scEFSC: Accurate single-cell RNA-seq data analysis via ensemble consensus clustering based on multiple feature selections</a></h4><p>Chuang Bian, Xubin Wang, Yanchi Su, <strong>Yunhe Wang</strong>, Ka-Chun Wong, and Xiangtao Li.</p><p class="publication-venue"><em>Computational and Structural Biotechnology Journal</em>, 20:2181–2197, 2022.</p><p class="publication-links"><a href="https://doi.org/10.1016/j.csbj.2022.04.023">DOI: 10.1016/j.csbj.2022.04.023</a></p></article></li>
+  <li><article class="publication-info publication-compact"><h4><a href="https://doi.org/10.1016/j.knosys.2021.107633">A self-adaptive weighted differential evolution approach for large-scale feature selection</a></h4><p>Xubin Wang, <strong>Yunhe Wang</strong>, Ka-Chun Wong, and Xiangtao Li.</p><p class="publication-venue"><em>Knowledge-Based Systems</em>, 235, Article 107633, 2022.</p><p class="publication-links"><a href="https://doi.org/10.1016/j.knosys.2021.107633">DOI: 10.1016/j.knosys.2021.107633</a></p></article></li>
 </ul>
 
 <h3 class="publication-year">2021</h3>
-  <ul class="publication-list publication-list--compact">
-    <li><a href="https://www.researchgate.net/publication/355738691_A_self-adaptive_weighted_differential_evolution_approach_for_large-scale_feature_selection">A self-adaptive weighted differential evolution approach for large-scale feature selection</a></li>
-    <li><a href="https://www.researchgate.net/publication/351397551_Evolutionary_Multiobjective_Clustering_Algorithms_With_Ensemble_for_Patient_Stratification">Evolutionary Multiobjective Clustering Algorithms With Ensemble for Patient Stratification</a></li>
-    <li><a href="https://www.researchgate.net/publication/348562830_Identification_of_haploinsufficient_genes_from_epigenomic_data_using_deep_forest">Identification of haploinsufficient genes from epigenomic data using deep forest</a></li>
-    <li><a href="https://www.researchgate.net/publication/348530416_A_Comparative_Study_of_Swarm_Intelligence_Algorithms_for_UCAV_Path-Planning_Problems">A Comparative Study of Swarm Intelligence Algorithms for UCAV Path-Planning Problems</a></li>
-    <li><a href="https://www.researchgate.net/publication/354120222_Modified_chemical_reaction_optimization_and_its_application_in_engineering_problems">Modified chemical reaction optimization and its application in engineering problems</a></li>
-  </ul>
+<ul class="publication-list publication-list--compact">
+  <li><article class="publication-info publication-compact"><h4><a href="https://doi.org/10.1093/bib/bbaa393">Identification of haploinsufficient genes from epigenomic data using deep forest</a></h4><p>Yuning Yang, Shaochuan Li, <strong>Yunhe Wang</strong>, Zhiqiang Ma, Ka-Chun Wong, and Xiangtao Li.</p><p class="publication-venue"><em>Briefings in Bioinformatics</em>, 22(5), Article bbaa393, 2021.</p><p class="publication-links"><a href="https://doi.org/10.1093/bib/bbaa393">DOI: 10.1093/bib/bbaa393</a></p></article></li>
+  <li><article class="publication-info publication-compact"><h4><a href="https://doi.org/10.3390/math9020171">A Comparative Study of Swarm Intelligence Algorithms for UCAV Path-Planning Problems</a></h4><p>Haoran Zhu, <strong>Yunhe Wang</strong>, Zhiqiang Ma, and Xiangtao Li.</p><p class="publication-venue"><em>Mathematics</em>, 9(2), Article 171, 2021.</p><p class="publication-links"><a href="https://doi.org/10.3390/math9020171">DOI: 10.3390/math9020171</a></p></article></li>
+  <li><article class="publication-info publication-compact"><h4><a href="https://doi.org/10.3934/mbe.2021354">Modified chemical reaction optimization and its application in engineering problems</a></h4><p>Shijing Ma, <strong>Yunhe Wang</strong>, and Shouwei Zhang.</p><p class="publication-venue"><em>Mathematical Biosciences and Engineering</em>, 18(6):7143–7160, 2021.</p><p class="publication-links"><a href="https://doi.org/10.3934/mbe.2021354">DOI: 10.3934/mbe.2021354</a></p></article></li>
+  <li><article class="publication-info publication-compact"><h4><a href="https://doi.org/10.1093/bib/bbaa258">Identification of pan-cancer Ras pathway activation with deep learning</a></h4><p>Xiangtao Li, Shaochuan Li, <strong>Yunhe Wang</strong>, Shixiong Zhang, and Ka-Chun Wong.</p><p class="publication-venue"><em>Briefings in Bioinformatics</em>, 22(4), Article bbaa258, 2021.</p><p class="publication-links"><a href="https://doi.org/10.1093/bib/bbaa258">DOI: 10.1093/bib/bbaa258</a></p></article></li>
+  <li><article class="publication-info publication-compact"><h4><a href="https://doi.org/10.1109/TCBB.2020.2974953">Evolving Multiobjective Cancer Subtype Diagnosis From Cancer Gene Expression Data</a></h4><p><strong>Yunhe Wang</strong>, Zhiqiang Ma, Ka-Chun Wong, and Xiangtao Li.</p><p class="publication-venue"><em>IEEE/ACM Transactions on Computational Biology and Bioinformatics</em>, 18(6):2431–2444, 2021.</p><p class="publication-links"><a href="https://doi.org/10.1109/TCBB.2020.2974953">DOI: 10.1109/TCBB.2020.2974953</a></p></article></li>
+</ul>
 
 <h3 class="publication-year">2020</h3>
-  <ul class="publication-list publication-list--compact">
-    <li><a href="https://www.researchgate.net/publication/345491584_Identification_of_Pan-cancer_Ras_Pathway_Activation_with_Deep_Learning">Identification of Pan-cancer Ras Pathway Activation with Deep Learning</a></li>
-    <li><a href="https://www.researchgate.net/publication/341309123_Cancer_molecular_subtype_classification_from_hypervolume-based_discrete_evolutionary_optimization">Cancer molecular subtype classification from hypervolume-based discrete evolutionary optimization</a></li>
-    <li><a href="https://www.researchgate.net/publication/340329473_Nature-Inspired_Multiobjective_Patient_Stratification_from_Cancer_Gene_Expression_Data">Nature-Inspired Multiobjective Patient Stratification from Cancer Gene Expression Data</a></li>
-    <li><a href="https://www.researchgate.net/publication/339344948_Evolving_Multiobjective_Cancer_Subtype_Diagnosis_From_Cancer_Gene_Expression_Data">Evolving Multiobjective Cancer Subtype Diagnosis From Cancer Gene Expression Data</a></li>
-  </ul>
+<ul class="publication-list publication-list--compact">
+  <li><article class="publication-info publication-compact"><h4><a href="https://doi.org/10.1007/s00521-020-04846-2">Cancer molecular subtype classification from hypervolume-based discrete evolutionary optimization</a></h4><p><strong>Yunhe Wang</strong>, Shaochuan Li, Lei Wang, Zhiqiang Ma, and Xiangtao Li.</p><p class="publication-venue"><em>Neural Computing and Applications</em>, 32(19):15489–15502, 2020.</p><p class="publication-links"><a href="https://doi.org/10.1007/s00521-020-04846-2">DOI: 10.1007/s00521-020-04846-2</a></p></article></li>
+  <li><article class="publication-info publication-compact"><h4><a href="https://doi.org/10.1016/j.ins.2020.03.095">Nature-inspired multiobjective patient stratification from cancer gene expression data</a></h4><p><strong>Yunhe Wang</strong>, Zhiqiang Ma, Ka-Chun Wong, and Xiangtao Li.</p><p class="publication-venue"><em>Information Sciences</em>, 526:245–262, 2020.</p><p class="publication-links"><a href="https://doi.org/10.1016/j.ins.2020.03.095">DOI: 10.1016/j.ins.2020.03.095</a></p></article></li>
+</ul>
 
 <h3 class="publication-year">2019</h3>
-  <ul class="publication-list publication-list--compact">
-    <li><a href="https://www.researchgate.net/publication/331599890_Nature-Inspired_Multiobjective_Cancer_Subtype_Diagnosis">Nature-Inspired Multiobjective Cancer Subtype Diagnosis</a></li>
-    <li><a href="https://www.researchgate.net/publication/328673013_A_Novel_Artificial_Bee_Colony_Algorithm_for_Robust_Permutation_Flowshop_Scheduling">A Novel Artificial Bee Colony Algorithm for Robust Permutation Flowshop Scheduling</a></li>
-  </ul>
+<ul class="publication-list publication-list--compact">
+  <li><article class="publication-info publication-compact"><h4><a href="https://doi.org/10.1109/JTEHM.2019.2891746">Nature-Inspired Multiobjective Cancer Subtype Diagnosis</a></h4><p><strong>Yunhe Wang</strong>, Bo Liu, Zhiqiang Ma, Ka-Chun Wong, and Xiangtao Li.</p><p class="publication-venue"><em>IEEE Journal of Translational Engineering in Health and Medicine</em>, 7, Article 4300112, pp. 1–12, 2019.</p><p class="publication-links"><a href="https://doi.org/10.1109/JTEHM.2019.2891746">DOI: 10.1109/JTEHM.2019.2891746</a></p></article></li>
+  <li><article class="publication-info publication-compact"><h4><a href="https://doi.org/10.1007/978-3-319-98566-4_8">A Novel Artificial Bee Colony Algorithm for Robust Permutation Flowshop Scheduling</a></h4><p>Shijing Ma, <strong>Yunhe Wang</strong>, and Mingjie Li.</p><p class="publication-venue">In <em>Natural Computing for Unsupervised Learning</em>, pp. 163–182, Springer, 2019.</p><p class="publication-links"><a href="https://doi.org/10.1007/978-3-319-98566-4_8">DOI: 10.1007/978-3-319-98566-4_8</a></p></article></li>
+</ul>
 
 <h3 class="publication-year">2018</h3>
-  <ul class="publication-list publication-list--compact">
-    <li><a href="https://www.researchgate.net/publication/322612725_Multiobjective_EnvironmentEconomic_Power_Dispatch_Using_Evolutionary_Multiobjective_Optimization">Multiobjective Environment/Economic Power Dispatch Using Evolutionary Multiobjective Optimization</a></li>
-  </ul>
+<ul class="publication-list publication-list--compact">
+  <li><article class="publication-info publication-compact"><h4><a href="https://doi.org/10.1109/ACCESS.2018.2795702">Multiobjective Environment/Economic Power Dispatch Using Evolutionary Multiobjective Optimization</a></h4><p>Shijing Ma, <strong>Yunhe Wang</strong>, and Yinghua Lv.</p><p class="publication-venue"><em>IEEE Access</em>, 6:13066–13074, 2018.</p><p class="publication-links"><a href="https://doi.org/10.1109/ACCESS.2018.2795702">DOI: 10.1109/ACCESS.2018.2795702</a></p></article></li>
+</ul>
 
 <h3 class="publication-year">2017</h3>
-  <ul class="publication-list publication-list--compact">
-    <li><a href="https://www.researchgate.net/publication/321807121_A_Hybrid_Local_Search_Algorithm_for_the_Sequence_Dependent_Setup_Times_Flowshop_Scheduling_Problem_with_Makespan_Criterion">A Hybrid Local Search Algorithm for the Sequence Dependent Setup Times Flowshop Scheduling Problem with Makespan Criterion</a></li>
-    <li><a href="https://www.researchgate.net/publication/320827639_A_Hybrid_Chaotic_Biogeography_Based_Optimization_for_the_Sequence_Dependent_Setup_Times_Flowshop_Scheduling_Problem_With_Weighted_Tardiness_Objective">A Hybrid Chaotic Biogeography Based Optimization for the Sequence Dependent Setup Times Flowshop Scheduling Problem With Weighted Tardiness Objective</a></li>
-  </ul>
+<ul class="publication-list publication-list--compact">
+  <li><article class="publication-info publication-compact"><h4><a href="https://doi.org/10.3390/su9122318">A Hybrid Local Search Algorithm for the Sequence Dependent Setup Times Flowshop Scheduling Problem with Makespan Criterion</a></h4><p><strong>Yunhe Wang</strong>, Xiangtao Li, and Zhiqiang Ma.</p><p class="publication-venue"><em>Sustainability</em>, 9(12), Article 2318, 2017.</p><p class="publication-links"><a href="https://doi.org/10.3390/su9122318">DOI: 10.3390/su9122318</a></p></article></li>
+  <li><article class="publication-info publication-compact"><h4><a href="https://doi.org/10.1109/ACCESS.2017.2769100">A Hybrid Chaotic Biogeography Based Optimization for the Sequence Dependent Setup Times Flowshop Scheduling Problem With Weighted Tardiness Objective</a></h4><p><strong>Yunhe Wang</strong> and Xiangtao Li.</p><p class="publication-venue"><em>IEEE Access</em>, 5:26046–26062, 2017.</p><p class="publication-links"><a href="https://doi.org/10.1109/ACCESS.2017.2769100">DOI: 10.1109/ACCESS.2017.2769100</a></p></article></li>
+</ul>
 
 <h3 class="publication-year">2016</h3>
-  <ul class="publication-list publication-list--compact">
-    <li><a href="https://www.researchgate.net/publication/311688203_Classification_of_Gene_Expression_Data_Using_Multiobjective_Differential_Evolution">Classification of Gene Expression Data Using Multiobjective Differential Evolution</a></li>
-    <li><a href="https://www.researchgate.net/publication/312568199_BAMOKNN_A_novel_computational_method_for_predicting_the_apoptosis_protein_locations">BAMOKNN: A novel computational method for predicting the apoptosis protein locations</a></li>
-    <li><a href="https://www.researchgate.net/publication/309138076_Multi-Population_Based_Ensemble_Mutation_Method_for_Single_Objective_Bilevel_Optimization_Problem">Multi-Population Based Ensemble Mutation Method for Single Objective Bilevel Optimization Problem</a></li>
-  </ul>
+<ul class="publication-list publication-list--compact">
+  <li><article class="publication-info publication-compact"><h4><a href="https://doi.org/10.3390/en9121061">Classification of Gene Expression Data Using Multiobjective Differential Evolution</a></h4><p>Shijing Ma, Xiangtao Li, and <strong>Yunhe Wang</strong>.</p><p class="publication-venue"><em>Energies</em>, 9(12), Article 1061, 2016.</p><p class="publication-links"><a href="https://doi.org/10.3390/en9121061">DOI: 10.3390/en9121061</a></p></article></li>
+  <li><article class="publication-info publication-compact"><h4><a href="https://doi.org/10.1109/BIBM.2016.7822613">BAMOKNN: A novel computational method for predicting the apoptosis protein locations</a></h4><p>Xiangtao Li, Shijing Ma, and <strong>Yunhe Wang</strong>.</p><p class="publication-venue"><em>2016 IEEE International Conference on Bioinformatics and Biomedicine (BIBM)</em>, pp. 743–746, 2016.</p><p class="publication-links"><a href="https://doi.org/10.1109/BIBM.2016.7822613">DOI: 10.1109/BIBM.2016.7822613</a></p></article></li>
+  <li><article class="publication-info publication-compact"><h4><a href="https://doi.org/10.1109/ACCESS.2016.2617738">Multi-Population Based Ensemble Mutation Method for Single Objective Bilevel Optimization Problem</a></h4><p>Xiangtao Li, Shijing Ma, and <strong>Yunhe Wang</strong>.</p><p class="publication-venue"><em>IEEE Access</em>, 4:7262–7274, 2016.</p><p class="publication-links"><a href="https://doi.org/10.1109/ACCESS.2016.2617738">DOI: 10.1109/ACCESS.2016.2617738</a></p></article></li>
+</ul>
 
 <div class="section-heading" id="honors-awards">
   <span class="section-icon" aria-hidden="true">🏆</span>
