@@ -9,7 +9,7 @@ redirect_from:
 
 <section class="profile-intro" id="about">
   <p class="intro-greeting">Hi! I’m <strong>Yunhe Wang</strong>.</p>
-  <p>I’m currently an <strong>Associate Professor and Doctoral Supervisor</strong> at the School of Artificial Intelligence and Data Science, Hebei University of Technology. I also serve as Deputy Head of the Department of Artificial Intelligence and as a core research member of the Hebei Key Laboratory of Big Data Computing.</p>
+  <p>I’m currently an <strong>Associate Professor and Doctoral Supervisor</strong> at the School of Artificial Intelligence, Hebei University of Technology. I also serve as Deputy Head of the Department of Artificial Intelligence and as a core research member of the Hebei Key Laboratory of Big Data Computing.</p>
 
   <div class="research-statement">
     <p><em>My research focuses on</em> <strong>single-cell and spatial omics, bioinformatics, deep learning, and computational intelligence</strong>, aiming to develop interpretable and scalable computational methods for complex biomedical data analysis.</p>
@@ -51,7 +51,7 @@ redirect_from:
 <div class="timeline-list">
   <article class="timeline-item">
     <span class="timeline-date">Present</span>
-    <div><strong>Associate Professor and Doctoral Supervisor</strong><br>School of Artificial Intelligence and Data Science, Hebei University of Technology</div>
+    <div><strong>Associate Professor and Doctoral Supervisor</strong><br>School of Artificial Intelligence, Hebei University of Technology</div>
   </article>
   <article class="timeline-item">
     <span class="timeline-date">Present</span>
@@ -311,7 +311,7 @@ redirect_from:
 
 <div class="contact-panel">
   <div><span>Email</span><a href="mailto:wangyh082@hebut.edu.cn">wangyh082@hebut.edu.cn</a></div>
-  <div><span>Affiliation</span><p>School of Artificial Intelligence and Data Science, Hebei University of Technology</p></div>
+  <div><span>Affiliation</span><p>School of Artificial Intelligence, Hebei University of Technology</p></div>
   <div><span>Address</span><p>No. 5340 Xiping Road, Beichen District, Tianjin 300401, China</p></div>
   <div><span>Profiles</span><p><a href="https://teacher.hebut.edu.cn/publish/wangyh082/index.html">Official Faculty Profile</a> · <a href="https://www.researchgate.net/profile/Yunhe-Wang-10/research">ResearchGate</a></p></div>
 </div>
