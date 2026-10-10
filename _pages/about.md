@@ -182,6 +182,7 @@ redirect_from:
 
 <ul class="publication-list publication-list--compact">
   <li><article class="publication-info publication-compact"><h4><a href="https://doi.org/10.1002/advs.202524392">PAIR: Reconstructing Single-Cell Open-Chromatin Landscapes for Transcription Factor Regulome Mapping</a></h4><p>Yanchi Su, Qi Qi, Yi Fan, Yubo Wang, Gaoyang Hao, Ka-Chun Wong, <strong>Yunhe Wang</strong>, and Xiangtao Li.</p><p class="publication-venue"><em>Advanced Science</em>, 13(29), Article e24392, 2026.</p><p class="publication-links"><a href="https://doi.org/10.1002/advs.202524392">DOI: 10.1002/advs.202524392</a></p></article></li>
+  <li><article class="publication-info publication-compact"><h4><a href="https://academic.oup.com/bioinformatics/article/42/7/btag465/8721301">ARISE: RNA-anchored shared-edge topology and hierarchical fusion for spatial multi-omics integration</a></h4><p>Xiangxiang Wang, Yanchi Su, Gaoyang Hao, Meng Wang, <strong>Yunhe Wang*</strong>, and Xiangtao Li*.</p><p class="publication-venue"><em>Bioinformatics</em>, 42(7), Article btag465, 2026.</p><p class="publication-links"><a href="https://doi.org/10.1093/bioinformatics/btag465">DOI: 10.1093/bioinformatics/btag465</a></p></article></li>
 </ul>
 
 <h3 class="publication-year">2025</h3>
